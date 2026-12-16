@@ -1,0 +1,6 @@
+{
+  "name": "SortSight",
+  "description": "Zero-cost browser-local computer vision waste sorting, contamination detection, and municipal recycling rule intelligence.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
